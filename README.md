@@ -58,7 +58,7 @@ kOtOwls — проект для распознавания математиче�
 ## Авторы
 
 - [Leonid Perkin](https://github.com/Leonid-Perkin)
-- Tishina Elizaveta
+- [Tishina Elizaveta](https://github.com/tisinaelizaveta)
 
 ## Лицензия
 
